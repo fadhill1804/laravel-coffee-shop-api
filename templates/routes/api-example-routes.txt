@@ -1,0 +1,7 @@
+# Example routes to add in routes/api.php (inside auth:sanctum group)
+Route::post('/cart/add', [CartController::class,'add']);
+Route::get('/cart', [CartController::class,'list']);
+Route::put('/cart/{id}', [CartController::class,'updateQty']);
+Route::delete('/cart/{id}', [CartController::class,'deleteItem']);
+Route::post('/checkout', [CheckoutController::class,'checkout']);
+Route::get('/orders', [OrderController::class,'index']);
